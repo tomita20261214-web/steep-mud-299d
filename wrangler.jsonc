@@ -1,0 +1,6 @@
+{
+  "name": "steep-mud-299d",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-29",
+  "keep_vars": true
+}
